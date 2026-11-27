@@ -1,0 +1,75 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets and generated video frames
+data/
+raw_data/
+videos/
+images/
+
+# Large source media placed elsewhere
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Generated models, checkpoints, metrics, and training logs
+models/*
+!models/class_names.json
+!models/.gitkeep
+checkpoints/
+logs/
+runs/
+*.keras
+*.h5
+*.tflite
+*.ckpt
+checkpoint
+events.out.tfevents.*
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+~$*
+
+# IDE and editor settings
+.idea/
+.vscode/
+*.code-workspace
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
